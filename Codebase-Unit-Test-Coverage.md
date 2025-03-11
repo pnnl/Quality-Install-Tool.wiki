@@ -6,7 +6,7 @@ The goal is to get each number to at least 80% in the "All files" line of the re
 
 From the root of the project run `yarn test --coverage --watchAll=false` to generate the test coverage report
 
-`
+```
 ---------------------------------------------|---------|----------|---------|---------|--------------------------------
 File                                         | % Stmts | % Branch | % Funcs | % Lines | Uncovered Line #s              
 ---------------------------------------------|---------|----------|---------|---------|--------------------------------
@@ -129,4 +129,4 @@ Tests:       13 passed, 13 total
 Snapshots:   0 total
 Time:        10.782 s
 Ran all test suites.
-`
+```
