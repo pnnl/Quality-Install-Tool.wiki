@@ -132,3 +132,7 @@ Snapshots:   0 total
 Time:        10.782 s
 Ran all test suites.
 ```
+
+# Current Test Coverage (dd/mm/yy):
+
+(Add the latest report here)
