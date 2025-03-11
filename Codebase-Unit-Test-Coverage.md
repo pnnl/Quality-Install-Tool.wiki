@@ -4,7 +4,9 @@ As of 3/11/25 there is less than 5% test coverage for Statements, Branches, Func
 
 The goal is to get each number to at least 80% in the "All files" line of the report below.
 
-From the root of the project run `yarn test --coverage --watchAll=false` to generate the test coverage report
+From the root of the project run `yarn test --coverage --watchAll=false` to generate the test coverage report.
+
+# Starting Point - main branch - 3/11/25:
 
 ```
 ---------------------------------------------|---------|----------|---------|---------|--------------------------------
